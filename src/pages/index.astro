@@ -1,0 +1,28 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+import Hero from "../sections/Hero.astro";
+import Promo from "../sections/Promo.astro";
+import Services from "../sections/Services.astro";
+import Testimonials from "../sections/Testimonials.astro";
+import Contact from "../sections/Contact.astro";
+import FloatingWhatsApp from "../components/react/FloatingWhatsApp";
+---
+
+<Layout>
+  <Header />
+  
+  <main>
+    <Hero />
+    <Promo />
+    <Services />
+    <Testimonials />
+    <Contact />
+  </main>
+  
+  <Footer />
+  
+  <!-- Floating WhatsApp Button -->
+  <FloatingWhatsApp client:load />
+</Layout>
