@@ -1,31 +1,31 @@
 ---
-import { FadeInUp, FadeIn } from "../components/react/AnimatedComponents";
+
 ---
 
 <section id="contact" class="py-20 lg:py-28 bg-cream">
   <div class="container mx-auto px-4 lg:px-8">
     <!-- Section Header -->
     <div class="text-center max-w-2xl mx-auto mb-16">
-      <FadeInUp client:visible>
+      <div class="animate-fade-in-up">
         <span class="inline-block bg-secondary text-primary px-4 py-2 rounded-full text-sm font-medium mb-4">
           Hubungi Kami
         </span>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.1}>
+      </div>
+      <div class="animate-fade-in-up">
         <h2 class="font-display text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-900 mb-4">
           Booking <span class="text-primary">Sekarang</span>
         </h2>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.2}>
+      </div>
+      <div class="animate-fade-in-up">
         <p class="text-gray-600 text-lg">
           Hubungi kami melalui WhatsApp atau kunjungi studio kami di Probolinggo
         </p>
-      </FadeInUp>
+      </div>
     </div>
 
     <div class="grid lg:grid-cols-2 gap-8 lg:gap-12">
       <!-- Contact Info -->
-      <FadeInUp client:visible delay={0.2}>
+      <div class="animate-fade-in-up">
         <div class="space-y-6">
           <!-- WhatsApp Card -->
           <a
@@ -97,10 +97,10 @@ import { FadeInUp, FadeIn } from "../components/react/AnimatedComponents";
             </div>
           </div>
         </div>
-      </FadeInUp>
+      </div>
 
       <!-- Google Maps -->
-      <FadeIn client:visible delay={0.3}>
+      <div class="animate-fade-in">
         <div class="bg-white rounded-2xl overflow-hidden shadow-lg h-full min-h-[400px]">
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126093.74970456702!2d113.15927936876082!3d-7.754459039899799!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7aa7cbcd7fed3%3A0x3027a76e352bd10!2sProbolinggo%2C%20Probolinggo%20City%2C%20East%20Java!5e0!3m2!1sen!2sid!4v1706500000000!5m2!1sen!2sid"
@@ -113,11 +113,11 @@ import { FadeInUp, FadeIn } from "../components/react/AnimatedComponents";
             title="Lokasi Beby Beauty Studio Probolinggo"
           ></iframe>
         </div>
-      </FadeIn>
+      </div>
     </div>
 
     <!-- CTA Banner -->
-    <FadeInUp client:visible delay={0.4}>
+    <div class="animate-fade-in-up">
       <div class="mt-16 bg-gradient-to-r from-primary to-primary-dark rounded-3xl p-8 lg:p-12 text-center text-white relative overflow-hidden">
         <div class="absolute inset-0 opacity-10">
           <div class="absolute top-0 right-0 w-64 h-64 bg-white rounded-full blur-3xl"></div>
@@ -143,6 +143,6 @@ import { FadeInUp, FadeIn } from "../components/react/AnimatedComponents";
           </a>
         </div>
       </div>
-    </FadeInUp>
+    </div>
   </div>
 </section>

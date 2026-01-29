@@ -1,11 +1,10 @@
 ---
-import { FadeInUp, StaggerContainer, StaggerItem } from "../components/react/AnimatedComponents";
-
+// Using CSS animations and optimized images
 const services = [
   {
     title: "Eyelash Extension",
     description: "Tampil memukau dengan bulu mata lentik natural. Teknik profesional, hasil tahan lama hingga 3-4 minggu.",
-    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=400&q=75&fm=webp&fit=crop",
     features: ["Natural Look", "Tahan 3-4 Minggu", "Certified Expert"],
     price: "Mulai Rp 150K",
     badge: "Best Seller"
@@ -13,7 +12,7 @@ const services = [
   {
     title: "Nail Art",
     description: "Ekspresikan diri dengan nail art kreatif dan trendy. Menggunakan produk berkualitas premium.",
-    image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=75&fm=webp&fit=crop",
     features: ["Design Custom", "Gel/Akrilik", "Tahan Lama"],
     price: "Mulai Rp 100K",
     badge: "Popular"
@@ -21,7 +20,7 @@ const services = [
   {
     title: "Brow Treatment",
     description: "Alis sempurna sesuai bentuk wajah. Shaping, tinting, dan lamination untuk hasil maksimal.",
-    image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=600&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=400&q=75&fm=webp&fit=crop",
     features: ["Shaping", "Tinting", "Lamination"],
     price: "Mulai Rp 75K",
     badge: null
@@ -29,7 +28,7 @@ const services = [
   {
     title: "Home Treatment",
     description: "Nikmati layanan kecantikan profesional dari rumah. Kami datang ke lokasi Anda!",
-    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&auto=format&fit=crop&q=80",
+    image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=75&fm=webp&fit=crop",
     features: ["Fleksibel", "Privasi Terjaga", "Full Service"],
     price: "Mulai Rp 200K",
     badge: "Exclusive"
@@ -41,40 +40,36 @@ const services = [
   <div class="container mx-auto px-4 lg:px-8">
     <!-- Section Header -->
     <div class="text-center max-w-2xl mx-auto mb-16">
-      <FadeInUp client:visible>
-        <span class="inline-block bg-secondary text-primary px-4 py-2 rounded-full text-sm font-medium mb-4">
-          Layanan Kami
-        </span>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.1}>
-        <h2 class="font-display text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-900 mb-4">
-          Treatment <span class="text-primary">Premium</span>
-        </h2>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.2}>
-        <p class="text-gray-600 text-lg">
-          Layanan kecantikan profesional dengan kualitas terbaik untuk hasil maksimal
-        </p>
-      </FadeInUp>
+      <span class="inline-block bg-secondary text-primary px-4 py-2 rounded-full text-sm font-medium mb-4 animate-fade-in-up">
+        Layanan Kami
+      </span>
+      <h2 class="font-display text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-900 mb-4 animate-fade-in-up stagger-1">
+        Treatment <span class="text-primary">Premium</span>
+      </h2>
+      <p class="text-gray-600 text-lg animate-fade-in-up stagger-2">
+        Layanan kecantikan profesional dengan kualitas terbaik untuk hasil maksimal
+      </p>
     </div>
 
     <!-- Services Grid -->
-    <StaggerContainer client:visible className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
-      {services.map((service) => (
-        <StaggerItem client:visible>
-          <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 h-full flex flex-col">
-            <!-- Image -->
-            <div class="relative overflow-hidden aspect-[4/3]">
-              <img
-                src={service.image}
-                alt={service.title}
-                class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                loading="lazy"
-              />
-              {service.badge && (
-                <span class="absolute top-4 left-4 bg-accent text-white text-xs font-semibold px-3 py-1 rounded-full">
-                  {service.badge}
-                </span>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+      {services.map((service, index) => (
+        <div class={`group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-500 h-full flex flex-col animate-fade-in-up stagger-${index + 1}`}>
+          <!-- Image -->
+          <div class="relative overflow-hidden aspect-[4/3]">
+            <img
+              src={service.image}
+              alt={service.title}
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+              loading="lazy"
+              width="400"
+              height="300"
+              decoding="async"
+            />
+            {service.badge && (
+              <span class="absolute top-4 left-4 bg-accent text-white text-xs font-semibold px-3 py-1 rounded-full">
+                {service.badge}
+              </span>
               )}
               <div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
             </div>
@@ -114,13 +109,12 @@ const services = [
               </div>
             </div>
           </div>
-        </StaggerItem>
+        </div>
       ))}
-    </StaggerContainer>
+    </div>
 
     <!-- Additional Info -->
-    <FadeInUp client:visible delay={0.3}>
-      <div class="mt-16 bg-secondary/50 rounded-2xl p-8 lg:p-12">
+    <div class="mt-16 bg-secondary/50 rounded-2xl p-8 lg:p-12 animate-fade-in-up stagger-5">
         <div class="grid md:grid-cols-3 gap-8 text-center">
           <div>
             <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm">
@@ -151,6 +145,6 @@ const services = [
           </div>
         </div>
       </div>
-    </FadeInUp>
+    </div>
   </div>
 </section>

@@ -1,5 +1,5 @@
 ---
-import { FadeInUp, ScaleIn } from "../components/react/AnimatedComponents";
+// Using CSS animations for better performance
 ---
 
 <section id="promo" class="py-12 lg:py-16 bg-gradient-to-r from-primary via-primary-dark to-primary relative overflow-hidden">
@@ -10,57 +10,53 @@ import { FadeInUp, ScaleIn } from "../components/react/AnimatedComponents";
   </div>
   
   <div class="container mx-auto px-4 lg:px-8 relative z-10">
-    <ScaleIn client:visible>
-      <div class="flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-12">
-        <!-- Promo Badge -->
-        <div class="flex items-center gap-4">
-          <div class="relative">
-            <div class="w-20 h-20 lg:w-24 lg:h-24 bg-accent rounded-full flex items-center justify-center animate-pulse">
-              <div class="text-center">
-                <span class="block text-2xl lg:text-3xl font-bold text-white">20%</span>
-                <span class="block text-xs text-white/80 uppercase tracking-wider">OFF</span>
-              </div>
-            </div>
-            <div class="absolute -top-2 -right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-lg">
-              <span class="text-primary text-lg">🎉</span>
+    <div class="flex flex-col lg:flex-row items-center justify-between gap-6 lg:gap-12 animate-scale-in">
+      <!-- Promo Badge -->
+      <div class="flex items-center gap-4">
+        <div class="relative">
+          <div class="w-20 h-20 lg:w-24 lg:h-24 bg-accent rounded-full flex items-center justify-center animate-pulse">
+            <div class="text-center">
+              <span class="block text-2xl lg:text-3xl font-bold text-white">20%</span>
+              <span class="block text-xs text-white/80 uppercase tracking-wider">OFF</span>
             </div>
           </div>
+          <div class="absolute -top-2 -right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center shadow-lg">
+            <span class="text-primary text-lg">🎉</span>
+          </div>
         </div>
-
-        <!-- Promo Text -->
-        <div class="text-center lg:text-left flex-1 px-4 lg:px-0">
-          <p class="text-accent text-xs sm:text-sm font-medium uppercase tracking-wider mb-2">Promo Spesial Januari</p>
-          <h2 class="font-display text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-semibold text-white mb-2">
-            Diskon 20% Semua Treatment!
-          </h2>
-          <p class="text-white/80 text-sm lg:text-base max-w-2xl">
-            Dapatkan diskon spesial untuk semua layanan eyelash extension, nail art, dan brow treatment. Berlaku sampai akhir bulan!
-          </p>
-        </div>
-
-        <!-- CTA -->
-        <a
-          href="https://wa.me/6282245146699?text=Halo%20kak,%20saya%20mau%20pakai%20promo%20diskon%2020%25"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-flex items-center gap-2 bg-white text-primary px-6 sm:px-8 py-3 sm:py-4 rounded-full text-sm sm:text-base font-semibold hover:bg-secondary transition-all duration-300 shadow-lg hover:shadow-xl whitespace-nowrap flex-shrink-0"
-        >
-          Klaim Promo
-          <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
-          </svg>
-        </a>
       </div>
-    </ScaleIn>
+
+      <!-- Promo Text -->
+      <div class="text-center lg:text-left flex-1 px-4 lg:px-0">
+        <p class="text-accent text-xs sm:text-sm font-medium uppercase tracking-wider mb-2">Promo Spesial Januari</p>
+        <h2 class="font-display text-xl sm:text-2xl lg:text-3xl xl:text-4xl font-semibold text-white mb-2">
+          Diskon 20% Semua Treatment!
+        </h2>
+        <p class="text-white/80 text-sm lg:text-base max-w-2xl">
+          Dapatkan diskon spesial untuk semua layanan eyelash extension, nail art, dan brow treatment. Berlaku sampai akhir bulan!
+        </p>
+      </div>
+
+      <!-- CTA -->
+      <a
+        href="https://wa.me/6282245146699?text=Halo%20kak,%20saya%20mau%20pakai%20promo%20diskon%2020%25"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 bg-white text-primary px-6 sm:px-8 py-3 sm:py-4 rounded-full text-sm sm:text-base font-semibold hover:bg-secondary transition-all duration-300 shadow-lg hover:shadow-xl whitespace-nowrap flex-shrink-0"
+      >
+        Klaim Promo
+        <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+        </svg>
+      </a>
+    </div>
 
     <!-- Countdown hint -->
-    <FadeInUp client:visible delay={0.2}>
-      <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-4 text-white/60 text-xs sm:text-sm px-4 lg:px-0">
-        <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-        </svg>
-        <span>Promo berlaku hingga 31 Januari 2026</span>
-      </div>
-    </FadeInUp>
+    <div class="mt-8 flex flex-wrap items-center justify-center lg:justify-start gap-2 sm:gap-4 text-white/60 text-xs sm:text-sm px-4 lg:px-0 animate-fade-in-up stagger-2">
+      <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <span>Promo berlaku hingga 31 Januari 2026</span>
+    </div>
   </div>
 </section>

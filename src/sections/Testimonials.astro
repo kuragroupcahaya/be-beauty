@@ -1,5 +1,5 @@
 ---
-import { FadeInUp, StaggerContainer, StaggerItem } from "../components/react/AnimatedComponents";
+
 
 const testimonials = [
   {
@@ -7,28 +7,28 @@ const testimonials = [
     role: "Pelanggan Setia",
     content: "Sudah 2 tahun jadi pelanggan Beby Beauty Studio. Hasil eyelash extension-nya selalu natural dan tahan lama. Recommended banget!",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&auto=format&fit=crop&q=80"
+    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100?w=150&auto=format&fit=crop&q=80q=75?w=150&auto=format&fit=crop&q=80fm=webp?w=150&auto=format&fit=crop&q=80fit=crop"
   },
   {
     name: "Maya Anggraini",
     role: "First Timer",
     content: "Pertama kali coba eyelash extension di sini dan hasilnya memuaskan! Mbaknya ramah dan telaten. Pasti balik lagi.",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&auto=format&fit=crop&q=80"
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100?w=150&auto=format&fit=crop&q=80q=75?w=150&auto=format&fit=crop&q=80fm=webp?w=150&auto=format&fit=crop&q=80fit=crop"
   },
   {
     name: "Rina Kusuma",
     role: "Nail Art Lover",
     content: "Nail art di sini bagus-bagus! Design-nya up to date dan rapih. Harga juga affordable. Love it! 💅",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=150&auto=format&fit=crop&q=80"
+    avatar: "https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100?w=150&auto=format&fit=crop&q=80q=75?w=150&auto=format&fit=crop&q=80fm=webp?w=150&auto=format&fit=crop&q=80fit=crop"
   },
   {
     name: "Sari Dewi",
     role: "Home Treatment",
     content: "Seneng banget ada layanan home treatment. Praktis dan nyaman, hasilnya tetap bagus seperti di salon. Thank you Beby!",
     rating: 5,
-    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80"
+    avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100?w=150&auto=format&fit=crop&q=80q=75?w=150&auto=format&fit=crop&q=80fm=webp?w=150&auto=format&fit=crop&q=80fit=crop"
   }
 ];
 ---
@@ -37,27 +37,27 @@ const testimonials = [
   <div class="container mx-auto px-4 lg:px-8">
     <!-- Section Header -->
     <div class="text-center max-w-2xl mx-auto mb-16">
-      <FadeInUp client:visible>
+      <div class="animate-fade-in-up">
         <span class="inline-block bg-white text-primary px-4 py-2 rounded-full text-sm font-medium mb-4 shadow-sm">
           Testimoni
         </span>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.1}>
+      </div>
+      <div class="animate-fade-in-up">
         <h2 class="font-display text-3xl lg:text-4xl xl:text-5xl font-semibold text-gray-900 mb-4">
           Apa Kata <span class="text-primary">Mereka?</span>
         </h2>
-      </FadeInUp>
-      <FadeInUp client:visible delay={0.2}>
+      </div>
+      <div class="animate-fade-in-up">
         <p class="text-gray-600 text-lg">
           Ribuan pelanggan sudah merasakan pengalaman kecantikan terbaik bersama kami
         </p>
-      </FadeInUp>
+      </div>
     </div>
 
     <!-- Testimonials Grid -->
-    <StaggerContainer client:visible className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
       {testimonials.map((testimonial) => (
-        <StaggerItem client:visible>
+        <div class="animate-fade-in-up">
           <div class="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 h-full flex flex-col">
             <!-- Rating Stars -->
             <div class="flex gap-1 mb-4">
@@ -87,19 +87,19 @@ const testimonials = [
               </div>
             </div>
           </div>
-        </StaggerItem>
+        </div>
       ))}
-    </StaggerContainer>
+    </div>
 
     <!-- Social Proof -->
-    <FadeInUp client:visible delay={0.3}>
+    <div class="animate-fade-in-up">
       <div class="mt-16 text-center">
         <div class="inline-flex items-center gap-4 bg-white rounded-full px-8 py-4 shadow-lg">
           <div class="flex -space-x-3">
-            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
-            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&auto=format&fit=crop&q=80" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
-            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=100&auto=format&fit=crop&q=80" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80?w=100&auto=format&fit=crop&q=80q=75?w=100&auto=format&fit=crop&q=80fm=webp?w=100&auto=format&fit=crop&q=80fit=crop" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80?w=100&auto=format&fit=crop&q=80q=75?w=100&auto=format&fit=crop&q=80fm=webp?w=100&auto=format&fit=crop&q=80fit=crop" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+            <img src="https://images.unsplash.com/photo-1489424731084-a5d8b219a5bb?w=80?w=100&auto=format&fit=crop&q=80q=75?w=100&auto=format&fit=crop&q=80fm=webp?w=100&auto=format&fit=crop&q=80fit=crop" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80?w=100&auto=format&fit=crop&q=80q=75?w=100&auto=format&fit=crop&q=80fm=webp?w=100&auto=format&fit=crop&q=80fit=crop" alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" />
           </div>
           <div class="text-left">
             <p class="font-semibold text-gray-900">5.400+ Pelanggan Puas</p>
@@ -107,6 +107,6 @@ const testimonials = [
           </div>
         </div>
       </div>
-    </FadeInUp>
+    </div>
   </div>
 </section>

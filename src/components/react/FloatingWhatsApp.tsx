@@ -1,19 +1,10 @@
-"use client";
-
-import { motion } from "framer-motion";
-
 export function FloatingWhatsApp() {
   return (
-    <motion.a
+    <a
       href="https://wa.me/6282245146699?text=Halo%20Beby%20Beauty%20Studio,%20saya%20ingin%20booking%20treatment"
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group"
-      initial={{ scale: 0, opacity: 0 }}
-      animate={{ scale: 1, opacity: 1 }}
-      transition={{ delay: 1, type: "spring", stiffness: 200 }}
-      whileHover={{ scale: 1.1 }}
-      whileTap={{ scale: 0.95 }}
+      className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 group animate-bounce-in hover:scale-110 active:scale-95 transition-transform"
       aria-label="Chat via WhatsApp"
     >
       {/* Pulse animation ring */}
@@ -35,7 +26,7 @@ export function FloatingWhatsApp() {
       <span className="hidden sm:block absolute right-full mr-3 top-1/2 -translate-y-1/2 px-3 py-2 bg-white text-gray-700 text-sm font-medium rounded-lg shadow-lg opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap">
         Chat dengan kami!
       </span>
-    </motion.a>
+    </a>
   );
 }
 
